@@ -1,0 +1,120 @@
+{
+  "products": [
+    {
+      "id": "PIL-DEMO-001",
+      "name": "Hydra Calm Moisturizer",
+      "category": "moisturizer",
+      "price_inr": 499,
+      "assumed_cost_inr": 180,
+      "ingredients": [
+        "glycerin",
+        "ceramide",
+        "squalane"
+      ],
+      "concerns": [
+        "hydration",
+        "dryness"
+      ],
+      "description": "Demo moisturizer fixture with humectant and emollient ingredients."
+    },
+    {
+      "id": "PIL-DEMO-002",
+      "name": "Daily Shield Sunscreen SPF 50",
+      "category": "sunscreen",
+      "price_inr": 699,
+      "assumed_cost_inr": 260,
+      "ingredients": [
+        "zinc oxide",
+        "niacinamide"
+      ],
+      "concerns": [
+        "sun protection",
+        "pigmentation"
+      ],
+      "description": "Demo sunscreen fixture. Follow the product label for application and reapplication."
+    },
+    {
+      "id": "PIL-DEMO-003",
+      "name": "Gentle Cleanser",
+      "category": "cleanser",
+      "price_inr": 349,
+      "assumed_cost_inr": 120,
+      "ingredients": [
+        "glycerin",
+        "coco glucoside"
+      ],
+      "concerns": [
+        "cleansing",
+        "dryness"
+      ],
+      "description": "Demo gentle cleanser fixture for a basic cleansing routine."
+    },
+    {
+      "id": "PIL-DEMO-004",
+      "name": "Night Renewal Serum",
+      "category": "serum",
+      "price_inr": 799,
+      "assumed_cost_inr": 340,
+      "ingredients": [
+        "retinol",
+        "squalane"
+      ],
+      "concerns": [
+        "texture",
+        "aging appearance"
+      ],
+      "description": "Demo retinol serum fixture; use only according to verified label directions."
+    },
+    {
+      "id": "PIL-DEMO-005",
+      "name": "Clarifying Exfoliant",
+      "category": "exfoliant",
+      "price_inr": 599,
+      "assumed_cost_inr": 230,
+      "ingredients": [
+        "salicylic acid",
+        "glycerin"
+      ],
+      "concerns": [
+        "oiliness",
+        "congestion"
+      ],
+      "description": "Demo exfoliant fixture; frequency and compatibility require verified instructions."
+    }
+  ],
+  "ingredients": [
+    {
+      "inci": "Glycerin",
+      "aliases": [
+        "glycerol"
+      ],
+      "role": "humectant"
+    },
+    {
+      "inci": "Retinol",
+      "aliases": [
+        "vitamin A"
+      ],
+      "role": "skin-conditioning"
+    },
+    {
+      "inci": "Salicylic Acid",
+      "aliases": [
+        "BHA"
+      ],
+      "role": "exfoliating"
+    },
+    {
+      "inci": "Niacinamide",
+      "aliases": [
+        "vitamin B3"
+      ],
+      "role": "skin-conditioning"
+    },
+    {
+      "inci": "Ceramide",
+      "aliases": [],
+      "role": "skin-conditioning"
+    }
+  ]
+}

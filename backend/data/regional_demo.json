@@ -1,0 +1,47 @@
+[
+  {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "region": "West",
+    "orders": 420,
+    "revenue_inr": 318000,
+    "aov_inr": 757,
+    "channel": "Online"
+  },
+  {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "region": "West",
+    "orders": 810,
+    "revenue_inr": 688500,
+    "aov_inr": 850,
+    "channel": "Online"
+  },
+  {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "region": "South",
+    "orders": 650,
+    "revenue_inr": 552500,
+    "aov_inr": 850,
+    "channel": "Online"
+  },
+  {
+    "city": "Delhi",
+    "state": "Delhi",
+    "region": "North",
+    "orders": 590,
+    "revenue_inr": 483800,
+    "aov_inr": 820,
+    "channel": "Offline"
+  },
+  {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "region": "South",
+    "orders": 360,
+    "revenue_inr": 288000,
+    "aov_inr": 800,
+    "channel": "Offline"
+  }
+]
