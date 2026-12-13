@@ -25,3 +25,19 @@ def test_optional_llm_reports_not_configured(monkeypatch):
     response=client.post("/api/ai/assist",json={"message":"Help me understand this product"})
     assert response.status_code == 200
     assert response.json()["status"] == "NOT_CONFIGURED"
+
+
+def test_heatwave_weather_simulation():
+    response = client.post("/api/weather/micro-climate", json={"city":"Delhi","simulation":"heatwave"})
+    assert response.status_code == 200
+    assert response.json()["temperature_c"] == 42.0
+    assert response.json()["fallback"] is True
+    assert "SPF 50" in " ".join(response.json()["formulation"]["adjustments"])
+
+
+def test_visual_screening_controlled_fallback():
+    response = client.post("/api/visual-screening?preset=dry_sensitive",
+                            files={"file": ("skin.jpg", b"fake-image-data", "image/jpeg")})
+    assert response.status_code == 200
+    assert response.json()["status"] == "CONTROLLED_FALLBACK"
+    assert len(response.json()["tensor_0_to_5"]) == 5
